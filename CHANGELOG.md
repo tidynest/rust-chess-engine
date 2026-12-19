@@ -4,6 +4,9 @@ Newest first. Items refer to `docs/AUDIT_2026-09-09.md` where one exists.
 
 ## Unreleased
 
+- CI also runs on `master` every Friday at 06:00 UTC, so a newly published
+  advisory or lint fails there instead of on the next pull request.
+
 - egui and eframe 0.37. The Resign button shows its flag instead of an
   empty box; the other button icons look as before.
 

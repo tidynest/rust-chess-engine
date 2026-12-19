@@ -4,6 +4,10 @@ on:
   push:
     branches: [master]
   pull_request:
+  # Weekly on master, Fridays 06:00 UTC. A new advisory, clippy lint or
+  # runner change otherwise shows up first as a failing pull request.
+  schedule:
+    - cron: "0 6 * * 5"
 
 # Every job only reads the repository.
 permissions:
