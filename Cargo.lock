@@ -682,7 +682,7 @@ dependencies = [
 
 [[package]]
 name = "chess-core"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "cozy-chess",
  "thiserror 2.0.21",
@@ -690,7 +690,7 @@ dependencies = [
 
 [[package]]
 name = "chess-desktop"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "anyhow",
  "chess-core",
@@ -705,7 +705,7 @@ dependencies = [
 
 [[package]]
 name = "chess-engine"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "anyhow",
  "tokio",

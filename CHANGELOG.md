@@ -2,7 +2,7 @@
 
 Newest first. Items refer to `docs/AUDIT_2026-09-09.md` where one exists.
 
-## Unreleased
+## 0.1.7 - 2026-12-19
 
 - CI also runs on `master` every Friday at 06:00 UTC, so a newly published
   advisory or lint fails there instead of on the next pull request.
