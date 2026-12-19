@@ -7,6 +7,14 @@ Newest first. Items refer to `docs/AUDIT_2026-09-09.md` where one exists.
 - egui and eframe 0.37. The Resign button shows its flag instead of an
   empty box; the other button icons look as before.
 
+- url 2.5.9 replaces 2.5.8, which has a stack overflow in `Url::origin()`
+  (RUSTSEC-2026-0592). rustix 1.1.6 replaces 1.1.4, which RUSTSEC-2026-0486
+  marks unsound. owned_ttf_parser, pin-project-lite and serde move off
+  releases that were yanked from crates.io, and ab_glyph 0.2.33 comes along
+  because 0.2.32 does not build against the new owned_ttf_parser.
+
+- async-executor 1.14.1 replaces 1.14.0, which was yanked from crates.io.
+
 - tokio 1.54.1 replaces 1.53.1, which RUSTSEC-2026-0386 marks unsound.
   `deny.toml` ignores zvariant, zvariant_derive and zbus_names, now listed
   as unmaintained (RUSTSEC-2026-0370 to 0372). eframe's accesskit still
