@@ -4,6 +4,9 @@ Newest first. Items refer to `docs/AUDIT_2026-09-09.md` where one exists.
 
 ## Unreleased
 
+- egui and eframe 0.37. The Resign button shows its flag instead of an
+  empty box; the other button icons look as before.
+
 - url 2.5.9 replaces 2.5.8, which has a stack overflow in `Url::origin()`
   (RUSTSEC-2026-0592). rustix 1.1.6 replaces 1.1.4, which RUSTSEC-2026-0486
   marks unsound. owned_ttf_parser, pin-project-lite and serde move off
